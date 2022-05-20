@@ -31,7 +31,7 @@ The enemies are circles.
 
 The enemies spawn at a random rate between 35 - 50. <br>
 There are 12 spawn points, each in a different location throughout the edge of the screen, distributed evenly. <br>
-It will choose a spawn point and choose a direction to move, respective to the the spawn point. <br>
+It will choose a spawn point and choose a direction to move, respective to the spawn point. <br>
 The angle will vary ± 35 degrees.
 
 ## Movement
@@ -42,6 +42,4 @@ it moves in the direction `direction`. <br>
 
 ## Getting hit
 If an enemy got hit by a bullet, the bullet and the enemy will both die.
-
-@name-take-n
 
