@@ -11,7 +11,13 @@ You can use WASD to move the player (W = forward, A = left, S = backwards, D = r
 The player's direction would not change. 
 
 Use the mouse to control the player's direction. <br>
-The direction is a `float` value. It will not round off to an `int`.
+The direction is a `float` value. It will not round off to an `int. <br>
+To prevent exploits, the player can't go off-screen.
+
+## Stats
+Health: 60
+Damage: 3.5
+Speed: 2
 
 ## Shooting
 
@@ -21,7 +27,8 @@ You can press SPACE to shoot one bullet. Each press shoots one bullet only. <br>
 By using the algorithm: <br>
 x += cos(direction)*speed <br>
 y += sin(direction)*speed, <br>
-it moves in the direction `direction`. <br> <br>
+it moves in the direction `direction`. <br> <be>
+(direction calculation is different)
 The direction is controlled with the mouse. (Player)
 
 # Enemies
@@ -29,16 +36,23 @@ The enemies are circles.
 
 ## Spawning
 
-The enemies spawn at a random rate between 35 - 50. <br>
+The enemies spawn at a random rate between 40 - 65. The rate will reset once the enemy is spawned. <br>
 There are 12 spawn points, each in a different location throughout the edge of the screen, distributed evenly. <br>
 It will choose a spawn point and choose a direction to move, respective to the spawn point. <br>
-The angle will vary ± 35 degrees.
+The angle will vary ± between -35 to 35 degrees. <br>
+Additionally, it will despawn after 5 seconds (assume it must cross the entire screen).
+
+## Stats
+Health: 12
+Damage: 3
+Speed: 5 ± between -0.7 to 0.7 (rounded to the nearest int.)
 
 ## Movement
 By using the a similar algorithm with the bullet: <br>
 x += cos(direction)*speed <br>
 y -= sin(direction)*speed, <br>
 it moves in the direction `direction`. <br>
+It also spins
 
 ## Getting hit
 If an enemy got hit by a bullet, the bullet and the enemy will both die.
