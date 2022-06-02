@@ -11,7 +11,7 @@ You can use WASD to move the player (W = forward, A = left, S = backwards, D = r
 The player's direction would not change. 
 
 Use the mouse to control the player's direction. <br>
-The direction is a `float` value. It will not round off to an `int. <br>
+The direction is a `float` value. It will not round off to an `int`. <br>
 To prevent exploits, the player can't go off-screen.
 
 ## Stats
@@ -45,7 +45,7 @@ Additionally, it will despawn after 5 seconds (assume it must cross the entire s
 ## Stats
 Health: 12
 Damage: 3
-Speed: 5 ± between -0.7 to 0.7 (rounded to the nearest int.)
+Speed: 5 ± between -0.7 to 0.7 (rounded to the nearest `int`.)
 
 ## Movement
 By using the a similar algorithm with the bullet: <br>
