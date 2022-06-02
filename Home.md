@@ -15,9 +15,9 @@ The direction is a `float` value. It will not round off to an `int`. <br>
 To prevent exploits, the player can't go off-screen.
 
 ## Stats
-Health: 60
-Damage: 3.5
-Speed: 2
+Health: 60 <br>
+Damage: 3.5 <br>
+Speed: 2 <br>
 
 ## Shooting
 
@@ -43,9 +43,9 @@ The angle will vary ± between -35 to 35 degrees. <br>
 Additionally, it will despawn after 5 seconds (assume it must cross the entire screen).
 
 ## Stats
-Health: 12
-Damage: 3
-Speed: 5 ± between -0.7 to 0.7 (rounded to the nearest `int`.)
+Health: 12 <br>
+Damage: 3 <br>
+Speed: 5 ± between -0.7 to 0.7 (rounded to the nearest `int`). <br>
 
 ## Movement
 By using the a similar algorithm with the bullet: <br>
