@@ -45,7 +45,7 @@ Additionally, it will despawn after 5 seconds (assume it must cross the entire s
 ## Stats
 Health: 12 <br>
 Damage: 3 <br>
-Speed: 5 ± between -0.7 to 0.7 (rounded to the nearest `int`). <br>
+Speed: 5 ± 0.7 (any number inside range -0.7 to 0.7) (rounded to the nearest `int`). <br>
 
 ## Movement
 By using the a similar algorithm with the bullet: <br>
