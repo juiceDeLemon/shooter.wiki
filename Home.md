@@ -39,7 +39,7 @@ The enemies are circles.
 The enemies spawn at a random rate between 40 - 65. The rate will reset once the enemy is spawned. <br>
 There are 12 spawn points, each in a different location throughout the edge of the screen, distributed evenly. <br>
 It will choose a spawn point and choose a direction to move, respective to the spawn point. <br>
-The angle will vary ± between -35 to 35 degrees. <br>
+The angle will vary ± 35 degrees (any number between range -35 to 35). <br>
 Additionally, it will despawn after 5 seconds (assume it must cross the entire screen).
 
 ## Stats
