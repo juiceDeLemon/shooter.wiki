@@ -3,7 +3,7 @@
 _Please note that this project is still in beta._
 
 # Player
-The player is a triangle. Its health is the text at mid-top.
+The player is a triangle. Its health will be represented as a health bar at the top left of the screen
 
 ## Movement
 
@@ -17,7 +17,7 @@ To prevent exploits, the player can't go off-screen.
 ## Stats
 Health: 60 <br>
 Damage: 3.5 <br>
-Speed: 2 <br>
+Speed: 5 <br>
 
 ## Shooting
 
@@ -56,4 +56,18 @@ It also spins
 
 ## Getting hit
 If an enemy got hit by a bullet, the bullet and the enemy will both die.
+
+# Scoring system
+- You will get 1 point for each second.
+- 1 point for every bullet hit
+- 2 + speed points for every enemy kill
+
+The display will be rounded to the nearest `int`, but the score is a `float`.
+
+# Buttons
+Right now there will only be a quit button. 
+
+## Quit Button
+
+The quit button is the only button in the game. It is a cross in a circle. It quits the game when you press it.
 
